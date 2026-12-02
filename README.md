@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # @malakaofc/yts-search
 
 🚀 Easy YouTube video search for Node.js and WhatsApp bots. No API keys needed.
@@ -108,4 +108,3 @@ MIT
 =======
 # yts-search
 @malakaofc/yts-search
->>>>>>> 65e120d5f02f787d6370e68bcb9a833c77183f6d
